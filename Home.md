@@ -2,8 +2,8 @@
 
 Been doing some **stuff**, hence the name.
 
-List of programs:
+Program Wiki:
 
-* Determinant
+* [Determinant](https://github.com/Animesh-Ghosh/Stuff/wiki/Determinant#determinant)
 * Tree
 * TestShift
