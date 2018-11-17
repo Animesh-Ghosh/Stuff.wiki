@@ -2,7 +2,7 @@
 
 This program is a solution for Problem 35 at http://bitsplease.pythonanywhere.com.
 
-It has been implemented in C (using static memory allocation) and C++ (using dynamic memory allocation).
+It has was originally implemented in C (using static memory allocation) and then C++ (using dynamic memory allocation).
 
 Problem statement: Evaluate determinant of a n * n matrix.
 
