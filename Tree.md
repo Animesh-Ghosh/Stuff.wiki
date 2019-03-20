@@ -2,7 +2,7 @@
 
 This program is an implementation of the Binary Search Tree data structure in C++.
 
-It is an on-going development (by 2-3 beginners! 😅).
+It is an on-going development.
 
 Functions implemented so far...
 
